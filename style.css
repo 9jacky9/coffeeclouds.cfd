@@ -199,3 +199,5 @@ article a:not(.button):not(.brand):hover {
   filter: brightness(0.92) !important;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18) !important;
 }
+
+.promotion-disclosure{font-size:.9rem;line-height:1.8;color:var(--ink);max-width:65ch;margin-top:22px}.button:focus-visible,a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
